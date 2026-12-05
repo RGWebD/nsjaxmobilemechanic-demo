@@ -1,0 +1,196 @@
+# North Jax Mobile Mechanic
+
+> Veteran-owned mobile mechanic open 24 hours, serving Jacksonville and surrounding areas. Foreign and domestic cars, trucks and motorcycles repaired at your home, workplace or roadside.
+
+- Phone: (904) 934-4230
+- Hours: Open 24 hours, 7 days a week
+- Service area: Jacksonville and surrounding areas (mobile only; no shop address published). Google lists the business near Callahan, FL.
+- Veteran-owned: yes (Google Business Profile attribute)
+- Google rating: 4.1 out of 5 from 17 reviews
+- Google Business Profile: https://www.google.com/maps?cid=6828449077931436160
+- Also known as: NS Jax Mobile Mechanic (business card), NorthJax Mobile Mechanic
+- Tagline: Brake Out and Strut Your Stuff
+
+## About (in their words)
+North Jax Mobile Mechanic provides reliable mobile auto repair throughout Jacksonville and surrounding areas. We service foreign and domestic cars, trucks, and motorcycles at your home, workplace, or roadside location. Our services include diagnostics, alternators, starters, batteries, brakes, water pumps, belts, tune-ups, and routine maintenance. We focus on honest pricing, quality workmanship, and getting you back on the road quickly.
+
+## Services in detail
+
+### Diagnostics
+URL: https://rgwebd.github.io/nsjaxmobilemechanic-demo/services/diagnostics/
+
+Diagnostics is the first item on our service list. We come to your car, check what it's doing and tell you what's wrong before any parts get replaced.
+
+Common signs:
+- Check engine light on or flashing
+- Car runs rough, hesitates or stalls
+- A new noise, smell or vibration
+- Warning lights on the dash you can't explain
+- A problem another shop couldn't pin down
+
+What a visit looks like:
+1. Talk through the symptoms: when it started, when it happens, what changed
+2. Scan for stored fault codes and look at live data where the vehicle allows it
+3. Hands-on checks of the systems the codes and symptoms point to
+4. A plain-English explanation of what we found and what it will take to fix
+
+FAQ:
+Q: Can you diagnose my car where it's parked?
+A: Yes. Diagnostics is on our service list and we come to your home, your workplace or the roadside, anywhere in Jacksonville and surrounding areas.
+Q: Does a check engine light mean something serious?
+A: Not always. The light means the engine computer logged a fault. It can be something small or something that needs attention soon. A flashing light usually means a misfire, so it's best not to keep driving hard on it.
+Q: Will you show me what's wrong?
+A: That's how we like to work. One customer put it this way: "He showed me all that was wrong with my CARS."
+
+### Alternators & Starters
+URL: https://rgwebd.github.io/nsjaxmobilemechanic-demo/services/alternators-starters/
+
+Alternators and starters are both on our list. If your car clicks, won't crank or keeps killing batteries, we come to you and replace the part where the car sits.
+
+Common signs:
+- A single click or rapid clicking when you turn the key
+- Engine cranks slowly or not at all with a good battery
+- Battery or charging light on while driving
+- Headlights dim or flicker, electrical accessories act up
+- You keep needing a jump
+
+What a visit looks like:
+1. Test the battery first so a weak battery isn't mistaken for a bad starter or alternator
+2. Check the charging output and the starting circuit
+3. Replace the failed alternator or starter and check the belt and connections
+4. Confirm the car starts and the charging system is working before we leave
+
+FAQ:
+Q: How do I know if it's the alternator or the starter?
+A: A starter problem shows up when you try to start the car: a click, a grind or nothing. An alternator problem shows up while driving: a battery light, dimming lights, and a battery that keeps running down. We test both.
+Q: Can a bad alternator kill a new battery?
+A: Yes. If the alternator isn't charging, the car runs off the battery until it's drained, even a brand-new one. That's why we check the charging system, not just the battery.
+Q: Do I need to tow the car to you?
+A: No. We're mobile. We replace alternators and starters at your home, your workplace or the roadside.
+
+### Batteries
+URL: https://rgwebd.github.io/nsjaxmobilemechanic-demo/services/batteries/
+
+Batteries are on our service list. Dead in the driveway or stuck in a parking lot, call and we'll come test it and replace it if that's what it needs.
+
+Common signs:
+- Car won't start or cranks slowly, especially on cool mornings
+- Clicking with dim dash lights
+- Corrosion built up on the battery terminals
+- The battery is several years old
+- You've needed more than one jump lately
+
+What a visit looks like:
+1. Test the battery's condition and charge
+2. Clean or check the terminals and cables
+3. Replace the battery if it's failed
+4. Check that the alternator is charging so the new battery stays healthy
+
+FAQ:
+Q: Is it the battery or something else?
+A: Often it's the battery, but a bad alternator, a failing starter or a loose cable can look the same. We test before replacing anything.
+Q: Can you come if I'm stuck in a parking lot?
+A: Yes. We work at homes, workplaces and roadside locations in Jacksonville and surrounding areas, and we're open 24 hours a day.
+Q: How long do car batteries last?
+A: Many last somewhere around three to five years, but heat is hard on batteries, so Florida batteries can wear out sooner.
+
+### Brakes
+URL: https://rgwebd.github.io/nsjaxmobilemechanic-demo/services/brakes/
+
+Brakes are on our service list. Squealing, grinding or a soft pedal? We come to you, pull the wheels, show you what's worn and fix it on the spot.
+
+Common signs:
+- Squealing or squeaking when you brake
+- Grinding or scraping metal sounds
+- Steering wheel or pedal shakes when stopping
+- Pedal feels soft, low or spongy
+- Car pulls to one side when braking, or the brake light is on
+
+What a visit looks like:
+1. Pull the wheels and inspect pads, rotors, calipers and hoses
+2. Show you what's worn and what isn't
+3. Replace worn parts and service the hardware
+4. Test the pedal feel and brakes before handing the car back
+
+FAQ:
+Q: Can brakes really be done in a driveway?
+A: Yes. Brake work needs a flat spot, a jack and the right tools, and we bring the tools. This photo of a Corvette with the wheel off is one of our own jobs.
+Q: Is grinding worse than squealing?
+A: Usually. Many pads have a small metal tab that squeals when they get low. Grinding often means the pad material is gone and metal is touching the rotor, so get it checked soon.
+Q: Brake out and strut your stuff?
+A: That's our tagline, and yes, the pun is on purpose.
+
+### Water Pumps & Belts
+URL: https://rgwebd.github.io/nsjaxmobilemechanic-demo/services/water-pumps-belts/
+
+Water pumps and belts are both on our list. If your car is running hot, leaking coolant or squealing under the hood, we come to you and fix it there.
+
+Common signs:
+- Temperature gauge climbing or an overheating warning
+- Coolant puddle or a sweet smell near the front of the car
+- Squealing or chirping from the engine, especially at start-up
+- Cracked, glazed or frayed belt
+- Power steering, A/C or charging acting up along with belt noise
+
+What a visit looks like:
+1. Find where the coolant is going or what the noise is coming from
+2. Inspect the belt, tensioner and pulleys
+3. Replace the water pump and refill and bleed the cooling system, or replace the belt
+4. Run the engine to temperature and check for leaks before we leave
+
+FAQ:
+Q: Should I keep driving if my car is overheating?
+A: It's safest not to. Driving an overheating engine can cause expensive damage. Pull over, let it cool, and call. We come to roadside locations.
+Q: Why does my belt squeal?
+A: A worn or glazed belt, a weak tensioner or a pulley that's starting to fail can all cause squealing. We'll find which one it is.
+Q: Are the water pump and belt related?
+A: On many engines the water pump is driven by a belt, so it's common to check both at the same time.
+
+### Tune-Ups & Routine Maintenance
+URL: https://rgwebd.github.io/nsjaxmobilemechanic-demo/services/tune-ups-maintenance/
+
+Tune-ups and routine maintenance are on our service list. Keep up with the work your car needs without sitting in a waiting room.
+
+Common signs:
+- Your car is due by mileage or by the maintenance reminder
+- Fuel mileage has dropped
+- Rough idle or slow acceleration
+- You bought a used car and don't know its history
+- It has been a long time since anyone looked under the hood
+
+What a visit looks like:
+1. Go over what's due for your vehicle
+2. Inspect belts, hoses, fluids, filters and ignition parts
+3. Replace what's worn or due
+4. Tell you what to keep an eye on next
+
+FAQ:
+Q: What does a tune-up include?
+A: It depends on the vehicle. On most modern cars it usually means checking and replacing parts like spark plugs, filters and ignition components as they come due, plus a general look over the engine.
+Q: Do you work on motorcycles too?
+A: Yes. We service foreign and domestic cars, trucks, and motorcycles.
+Q: Can you do maintenance while I'm at work?
+A: Yes. Your workplace is one of the places we come to, along with your home and the roadside.
+
+## General FAQ
+
+Q: Do you come to my location?
+A: Yes. We're a mobile mechanic. We work at your home, your workplace or a roadside location in Jacksonville and surrounding areas.
+Q: What are your hours?
+A: We're open 24 hours a day, 7 days a week.
+Q: What services do you offer?
+A: Diagnostics, alternators, starters, batteries, brakes, water pumps, belts, tune-ups and routine maintenance.
+Q: What kinds of vehicles do you work on?
+A: Foreign and domestic cars, trucks, and motorcycles.
+Q: Are you veteran-owned?
+A: Yes. North Jax Mobile Mechanic is a veteran-owned business.
+Q: How do I get a repair started?
+A: Call (904) 934-4230 and tell us the year, make and model, what the vehicle is doing and where it's parked.
+Q: Where are you based?
+A: We're a service-area business on the north side of Jacksonville and serve Jacksonville and surrounding areas, including Callahan.
+
+## Reviews (verbatim)
+
+- "Needed a mechanic again, so of course I called Zane. He's always very fast, reliable & does great work. I'll be calling him again when needed." (Crystal Moore, Google)
+- "Zane was awesome. He showed me all that was wrong with my CARS. He also was very nice and easy to discuss the troubles on my cars. He will take very good care of you. Came right to the house which was very convenient for me and came when he said he would. So I would recommend Zane to all who is looking for a good mechanic" (patrice The Blogger, Google)
+- "Best mechanic I know. If he can't fix it no one can. Very affordable labor and veteran so please support" (Heather G., Yelp)

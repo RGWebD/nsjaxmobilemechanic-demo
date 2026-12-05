@@ -1,0 +1,36 @@
+# North Jax Mobile Mechanic
+
+> Veteran-owned mobile mechanic open 24 hours, serving Jacksonville and surrounding areas. Foreign and domestic cars, trucks and motorcycles repaired at your home, workplace or roadside.
+
+- Phone: (904) 934-4230
+- Hours: Open 24 hours, 7 days a week
+- Service area: Jacksonville and surrounding areas (mobile only; no shop address published). Google lists the business near Callahan, FL.
+- Veteran-owned: yes (Google Business Profile attribute)
+- Google rating: 4.1 out of 5 from 17 reviews
+- Google Business Profile: https://www.google.com/maps?cid=6828449077931436160
+- Also known as: NS Jax Mobile Mechanic (business card), NorthJax Mobile Mechanic
+- Tagline: Brake Out and Strut Your Stuff
+
+## About (in their words)
+North Jax Mobile Mechanic provides reliable mobile auto repair throughout Jacksonville and surrounding areas. We service foreign and domestic cars, trucks, and motorcycles at your home, workplace, or roadside location. Our services include diagnostics, alternators, starters, batteries, brakes, water pumps, belts, tune-ups, and routine maintenance. We focus on honest pricing, quality workmanship, and getting you back on the road quickly.
+
+## Services
+- [Diagnostics](https://rgwebd.github.io/nsjaxmobilemechanic-demo/services/diagnostics/): Diagnostics is the first item on our service list. We come to your car, check what it's doing and tell you what's wrong before any parts get replaced.
+- [Alternators & Starters](https://rgwebd.github.io/nsjaxmobilemechanic-demo/services/alternators-starters/): Alternators and starters are both on our list. If your car clicks, won't crank or keeps killing batteries, we come to you and replace the part where the car sits.
+- [Batteries](https://rgwebd.github.io/nsjaxmobilemechanic-demo/services/batteries/): Batteries are on our service list. Dead in the driveway or stuck in a parking lot, call and we'll come test it and replace it if that's what it needs.
+- [Brakes](https://rgwebd.github.io/nsjaxmobilemechanic-demo/services/brakes/): Brakes are on our service list. Squealing, grinding or a soft pedal? We come to you, pull the wheels, show you what's worn and fix it on the spot.
+- [Water Pumps & Belts](https://rgwebd.github.io/nsjaxmobilemechanic-demo/services/water-pumps-belts/): Water pumps and belts are both on our list. If your car is running hot, leaking coolant or squealing under the hood, we come to you and fix it there.
+- [Tune-Ups & Routine Maintenance](https://rgwebd.github.io/nsjaxmobilemechanic-demo/services/tune-ups-maintenance/): Tune-ups and routine maintenance are on our service list. Keep up with the work your car needs without sitting in a waiting room.
+
+## Pages
+- [Home](https://rgwebd.github.io/nsjaxmobilemechanic-demo/)
+- [All services](https://rgwebd.github.io/nsjaxmobilemechanic-demo/services/)
+- [Our work (photos)](https://rgwebd.github.io/nsjaxmobilemechanic-demo/work/)
+- [About](https://rgwebd.github.io/nsjaxmobilemechanic-demo/about/)
+- [Reviews](https://rgwebd.github.io/nsjaxmobilemechanic-demo/reviews/)
+- [FAQ](https://rgwebd.github.io/nsjaxmobilemechanic-demo/faq/)
+- [Contact](https://rgwebd.github.io/nsjaxmobilemechanic-demo/contact/)
+
+## Notes
+- No prices are published; call for a quote.
+- Full text for AI assistants: https://rgwebd.github.io/nsjaxmobilemechanic-demo/llms-full.txt
